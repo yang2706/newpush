@@ -1,0 +1,46 @@
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: aliceblue;
+}
+.navbar{
+    width: 100%;
+    height: 17vh;
+    background-color: aqua;
+}
+.logo>img{
+    width: 150px;
+    height: 100%;
+    
+}
+.logo{
+    display: flex;
+    width: 400px;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.navbar-top{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.address{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.group-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.language{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
